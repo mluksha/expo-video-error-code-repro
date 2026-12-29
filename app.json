@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "expo-video-error-code-repro",
+    "slug": "expo-video-error-code-repro",
+    "ios": {
+      "bundleIdentifier": "dev.repro.expovideoerrorcode",
+      "infoPlist": {
+        "CFBundleAllowMixedLocalizations": true,
+        "CFBundleLocalizations": ["en", "fr"]
+      }
+    },
+    "plugins": ["expo-video"]
+  }
+}

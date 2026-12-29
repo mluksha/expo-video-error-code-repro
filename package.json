@@ -1,0 +1,13 @@
+{
+  "name": "expo-video-error-code-repro",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": { "ios": "expo run:ios --configuration Release" },
+  "dependencies": {
+    "expo": "59.0.7",
+    "expo-video": "59.0.2",
+    "react": "19.3.0",
+    "react-native": "0.89.1"
+  }
+}
